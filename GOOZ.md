@@ -1,0 +1,2 @@
+Welcome to the Hippie wiki!
+651f5bef2a2307c6922cf54c04b5e81de4d34c4f
